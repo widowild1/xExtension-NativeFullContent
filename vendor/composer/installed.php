@@ -3,7 +3,7 @@
         'name' => 'freshrss/native-full-content',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '72e57ec43863036c00e6efff973275480ec7b65f',
+        'reference' => '7cb653169289e7b8478d3b85e81156e202be0e61',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'freshrss/native-full-content' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '72e57ec43863036c00e6efff973275480ec7b65f',
+            'reference' => '7cb653169289e7b8478d3b85e81156e202be0e61',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
